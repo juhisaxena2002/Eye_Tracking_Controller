@@ -1,0 +1,15 @@
+# Eye Control System - Requirements
+# Install with: pip install -r requirements.txt
+
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+pyautogui>=0.9.54
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Optional: for GUI settings panel
+# PyQt5>=5.15.0
+
+# Optional: for better Linux support
+# python-xlib>=0.33      # Linux mouse control
+# Xlib>=0.21             # Linux X11 support
